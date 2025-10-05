@@ -1,0 +1,84 @@
+body{
+    background-color: #9787f3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: sans-serif;
+}
+.container{
+    margin-top: 50px;
+    background-color: #fff;
+    width: 400px;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+h1{
+    color: #9787f3;
+    font-weight: 800;
+    font-family: Tahoma;
+    text-align: center;
+}
+.task-input{
+    display: flex;
+    gap: 10px;
+    background: #9787f3;
+    padding: 14px;
+    border-radius: 10px;
+    max-width: 400px;
+}
+.task-input input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #fff;
+}
+.task-input input:focus{
+    border-color: #9787f3;
+}
+.task-input button{
+    background: black;
+    color: #fff;
+    border: none;
+    padding: 12px 15px;
+    font-weight: 700;
+    font-family: Tahoma;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.tasklist{
+    margin-top: 20px;
+    width: 100%;
+    max-width: 30px;
+}
+.taskitem{
+    background: #f4f4f4;
+    padding: 10px;
+    border-bottom: 1px #ccc solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.taskitem span{
+    font-size: 14px;
+}
+.taskitem span.completed{
+    text-decoration: line-through;
+    color: #9787f3;
+}
+.taskitem button{
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    font-family: Tahoma;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+.taskitem .edit{
+    background-color: #9787f3;
+    color: #fff;
+}
+.taskitem .delete{
+    background-color: red;
+    color: #fff;
+}
